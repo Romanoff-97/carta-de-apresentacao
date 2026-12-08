@@ -8,9 +8,9 @@
 body {
   width: 100%;
   min-height: 100vh;
-
   background-color: #383949;
-  color: rgb(153, 152, 152);
+  color: #e2e4f0;
+  line-height: 1.65;
 
   display: flex;
   flex-direction: column;
@@ -19,5 +19,6 @@ body {
 
 a {
   text-decoration: none;
-  color: white;
+  color: #a5aae8;
+  cursor: pointer;
 }

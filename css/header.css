@@ -1,52 +1,71 @@
 header {
-  background-color: #222;
-  padding: 25px;
+  background-color: #222229;
+  padding: 20px 5%;
+  border-bottom: 1px solid rgba(132, 137, 199, 0.2);
 
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
 }
+
+header .brand {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
 header h1 {
-  font-size: 2.8em;
-  font-weight: 200;
-  cursor: pointer;
+  font-size: 2.1rem;
+  font-weight: 400;
+  color: #a5aae8;
+  line-height: 1.2;
+}
+
+header .subtitle {
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: #b8bdd6;
 }
 
 header nav {
   display: flex;
   align-items: center;
+  gap: 18px;
+}
+
+header nav .nav-label {
+  font-size: 0.95rem;
+  color: #b8bdd6;
 }
 
 header nav a {
-  margin-right: 1.3em;
-  font-size: 1.5em;
+  font-size: 1.45rem;
+  color: #a5aae8;
+  transition: color 0.25s ease, transform 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
-header h1,
-a {
-  color: #8489c7;
-  transition: 0.5s ease-in-out;
+header nav a:hover,
+header nav a:focus-visible {
+  color: #ffffff;
+  transform: translateY(-2px);
 }
 
-header h1:hover,
-a:hover {
-  color: #fff;
-}
-
-header nav span {
-  padding-right: 10px;
-}
-
-@media (max-width: 800px) {
+@media (max-width: 768px) {
   header {
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-  }
-}
-@media (max-width: 750px) {
-  header h1 {
+    flex-direction: column;
     text-align: center;
+    padding: 20px;
+  }
+
+  header .brand {
+    align-items: center;
+  }
+
+  header h1 {
+    font-size: 1.75rem;
   }
 }
